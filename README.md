@@ -1,4 +1,4 @@
-[index.html](https://github.com/user-attachments/files/36748879/index.html)
+[advisor.html](https://github.com/user-attachments/files/36749321/advisor.html)[index.html](https://github.com/user-attachments/files/36749298/index.html)
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -134,8 +134,8 @@ a:focus-visible,summary:focus-visible{outline:3px solid #f0b3bb;outline-offset:2
 <div class="bar"><a class="btn" href="#contact">💬 แอด LINE</a><a class="btn o" href="#contact">📞 โทร</a></div>
 </body>
 </html>
-[advisor.html](https://github.com/user-attachments/files/36748903/advisor.html)
-<!DOCTYPE html>
+
+[Upl<!DOCTYPE html>
 <html lang="th">
 <head>
 <meta charset="utf-8">
@@ -352,7 +352,9 @@ $('ex2').onclick = () => preset({...off, rev:6000000, exp:3000000, vshare:70, cu
 </script>
 </body>
 </html>
-[tax-calculator.html](https://github.com/user-attachments/files/36748907/tax-calculator.html)
+oading advisor.html…]()
+
+[tax-calculator.html](https://github.com/user-attachments/files/36749327/tax-calculator.html)
 <!DOCTYPE html>
 <html lang="th">
 <head>
