@@ -1,4 +1,4 @@
-[advisor.html](https://github.com/user-attachments/files/36749321/advisor.html)[index.html](https://github.com/user-attachments/files/36749298/index.html)
+[index (3).html](https://github.com/user-attachments/files/36749592/index.3.html)
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -57,6 +57,10 @@ footer a{color:#fff}footer .w{display:flex;justify-content:space-between;gap:16p
 .bar{display:none}
 @media(max-width:700px){.bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--card);border-top:1px solid var(--line);padding:8px;gap:8px}.bar .btn{text-align:center;padding:10px}}
 a:focus-visible,summary:focus-visible{outline:3px solid #f0b3bb;outline-offset:2px}
+.ov{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column}.ov[hidden]{display:none}
+.ovb{display:flex;align-items:center;gap:14px;padding:10px 16px;background:var(--card);border-bottom:1px solid var(--line)}
+.ovb a{text-decoration:none;color:var(--red);font-weight:500}.ovb b{font-family:"Noto Serif Thai",serif}
+.ov iframe{flex:1;width:100%;border:0;background:var(--bg)}
 </style>
 </head>
 <body>
@@ -89,8 +93,8 @@ a:focus-visible,summary:focus-visible{outline:3px solid #f0b3bb;outline-offset:2
 <section id="tools" class="alt"><div class="w">
 <div class="sh"><small>FREE TOOLS</small><h2>เครื่องมือฟรีสำหรับผู้ประกอบการ</h2><p>ผลลัพธ์เป็นการประมาณการเบื้องต้น หากต้องการคำแนะนำเฉพาะกิจการ ปรึกษาเจ้าหน้าที่ของเราได้</p></div>
 <div class="g3">
-<div class="card tool"><div><h3>ที่ปรึกษารูปแบบธุรกิจและ VAT</h3><p>กรอกตัวเลขกิจการ แล้วดูว่าเป็นบุคคลธรรมดาหรือบริษัทเหมาะกว่า และต้องจด VAT หรือไม่</p></div><a class="btn" href="advisor.html">เริ่มวิเคราะห์</a></div>
-<div class="card tool"><div><h3>เครื่องคำนวณภาษีเงินได้</h3><p>คำนวณภาษีเงินได้บุคคลธรรมดาพร้อมค่าลดหย่อน ดูวิธีคิดทีละขั้น</p></div><a class="btn o" href="tax-calculator.html">คำนวณภาษี</a></div>
+<div class="card tool"><div><h3>ที่ปรึกษารูปแบบธุรกิจและ VAT</h3><p>กรอกตัวเลขกิจการ แล้วดูว่าเป็นบุคคลธรรมดาหรือบริษัทเหมาะกว่า และต้องจด VAT หรือไม่</p></div><a class="btn" href="#advisor">เริ่มวิเคราะห์</a></div>
+<div class="card tool"><div><h3>เครื่องคำนวณภาษีเงินได้</h3><p>คำนวณภาษีเงินได้บุคคลธรรมดาพร้อมค่าลดหย่อน ดูวิธีคิดทีละขั้น</p></div><a class="btn o" href="#tax">คำนวณภาษี</a></div>
 <div class="card tool"><div><h3>ปฏิทินกำหนดยื่นภาษี</h3><p>รวมกำหนดยื่นภาษีและส่งเอกสารที่สำคัญ ไม่พลาดเส้นตาย [เตรียมเนื้อหา]</p></div><a class="btn o" href="#">ดูปฏิทิน [เร็วๆ นี้]</a></div>
 </div></div></section>
 
@@ -132,10 +136,8 @@ a:focus-visible,summary:focus-visible{outline:3px solid #f0b3bb;outline-offset:2
 
 <footer><div class="w"><span>© บริษัท สำนักงานบัญชีขอนแก่น จำกัด สาขาศิลา [เลขทะเบียนนิติบุคคล]</span><span><a href="#">นโยบายความเป็นส่วนตัว</a> • เนื้อหาในเว็บเป็นข้อมูลทั่วไป ไม่ใช่คำปรึกษาเฉพาะราย</span></div></footer>
 <div class="bar"><a class="btn" href="#contact">💬 แอด LINE</a><a class="btn o" href="#contact">📞 โทร</a></div>
-</body>
-</html>
-
-[Upl<!DOCTYPE html>
+<div class="ov" id="ov" hidden><div class="ovb"><a href="#tools">← กลับหน้าแรก</a><b id="ovt"></b></div><iframe id="fr" title="เครื่องมือ"></iframe></div>
+<script type="text/plain" id="tool-advisor"><!DOCTYPE html>
 <html lang="th">
 <head>
 <meta charset="utf-8">
@@ -202,7 +204,6 @@ form h2:nth-of-type(1)::before{content:"📊"}form h2:nth-of-type(2)::before{con
 </style>
 </head>
 <body>
-<p style="margin:0;padding:10px 16px;font:15px system-ui,sans-serif"><a href="index.html">← กลับหน้าแรกสำนักงาน</a></p>
 <div class="wrap">
 <div class="hero"><div class="ic">🧮</div><div><h1>ที่ปรึกษาเลือกรูปแบบธุรกิจและ VAT</h1><p>กรอกข้อมูลกิจการ 2 นาที แล้วดูว่าควรเป็นบุคคลธรรมดาหรือบริษัท และต้องจด VAT ไหม</p><div class="chips"><span class="chip">ภาษีรวมเทียบสองแบบ</span><span class="chip">เกณฑ์ VAT 1.8 ล้าน</span><span class="chip">คัดลอกสรุปส่ง LINE</span></div></div></div>
 <div class="grid">
@@ -349,13 +350,11 @@ $('go').onclick = advise;
 $('f').addEventListener('keydown', e => { if (e.key==='Enter') advise(); });
 $('ex1').onclick = () => preset({...off, rev:900000, exp:450000, vshare:50, cust:'public', f5:true, f6:true});
 $('ex2').onclick = () => preset({...off, rev:6000000, exp:3000000, vshare:70, cust:'biz', f1:true, f2:true, sal:600000});
-</script>
+<\/script>
 </body>
 </html>
-oading advisor.html…]()
-
-[tax-calculator.html](https://github.com/user-attachments/files/36749327/tax-calculator.html)
-<!DOCTYPE html>
+</script>
+<script type="text/plain" id="tool-tax"><!DOCTYPE html>
 <html lang="th">
 <head>
 <meta charset="utf-8">
@@ -398,7 +397,6 @@ th{font-weight:600;color:var(--mute);font-size:.8rem}
 </style>
 </head>
 <body>
-<p style="margin:0;padding:10px 16px;font:15px system-ui,sans-serif"><a href="index.html">← กลับหน้าแรกสำนักงาน</a></p>
 <div class="wrap">
 <h1>เครื่องคำนวณภาษีเงินได้บุคคลธรรมดา</h1>
 <p class="sub">ประมาณการเบื้องต้นสำหรับเงินได้ประเภท 40(1) เงินเดือน และ 40(2) รับจ้างทั่วไป</p>
@@ -538,6 +536,20 @@ $('demo').onclick = () => {
   $('sso').value = 9000; $('withheld').value = 6000;
   render(); // ตัวอย่างนี้ควรได้ภาษี 12,600 บาท
 };
+<\/script>
+</body>
+</html>
+</script>
+<script>
+const TOOLS={advisor:['ที่ปรึกษารูปแบบธุรกิจและ VAT','tool-advisor'],tax:['เครื่องคำนวณภาษีเงินได้','tool-tax']};
+function route(){
+  const t=TOOLS[location.hash.slice(1)], ov=document.getElementById('ov'), fr=document.getElementById('fr');
+  if(!t){ov.hidden=true;fr.srcdoc='';document.body.style.overflow='';return;}
+  fr.srcdoc=document.getElementById(t[1]).textContent.replace(/<\\\/script/g,'</script');
+  document.getElementById('ovt').textContent=t[0];
+  ov.hidden=false;document.body.style.overflow='hidden';
+}
+addEventListener('hashchange',route);route();
 </script>
 </body>
 </html>
